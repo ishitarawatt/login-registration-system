@@ -1,59 +1,42 @@
-
-
 # 🔐 Login & Registration System
 
-## 📌 Project Overview
-This project is a frontend-based Login and Registration System developed as part of the **OutriX Web Development Internship Program**.
+> A front-end authentication flow with validation, show/hide password and a post-login dashboard redirect.
 
-It demonstrates form handling, authentication logic, validation, and UI/UX design using pure frontend technologies.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
----
+Built as part of the **OutriX Web Development Internship**.
 
-## 🎯 Objectives
-- Implement login and signup functionality
-- Validate user inputs
-- Simulate authentication using LocalStorage
-- Provide secure and user-friendly UI
-- Redirect users to dashboard after login
+> ⚠️ **Learning project.** Authentication is simulated with LocalStorage and is **not secure for real users**. A production system needs a server, hashed passwords and sessions.
 
----
+## Features
 
-## 🛠 Tech Stack
-- HTML
-- CSS
-- JavaScript
+- 🔁 Login / sign-up toggle
+- ✅ Form validation with clear error messages
+- 👁️ Show / hide password
+- 💾 LocalStorage-based authentication (simulated)
+- 🚪 Redirect to a dashboard after login
+- 📱 Responsive UI
 
----
+## Run
 
-## ✨ Features
-- Login & Signup toggle
-- Form validation
-- Show / Hide password
-- LocalStorage-based authentication
-- Error handling
-- Dashboard redirection
-- Responsive UI
+```bash
+git clone https://github.com/ishitarawatt/login-registration-system.git
+cd login-registration-system
+```
 
----
+Open `index.html` in your browser.
 
-## 🌐 Live Demo
-(Add GitHub Pages link)
+## Structure
 
-## 🎥 Video Demo
-(Add LinkedIn post link)
+```
+login-registration-system/
+├── index.html
+├── style.css
+└── script.js
+```
 
----
+## What I learned
 
-## 📚 Learning Outcomes
-- Authentication flow
-- DOM manipulation
-- LocalStorage usage
-- UI/UX best practices
-
----
-
-## 🙌 Acknowledgement
-Developed under the **OutriX Web Development Internship Program**.
-
-#OutriXJourney #WebDevelopment #Authentication #Internship
-<img width="2560" height="1440" alt="Screenshot 2026-01-02 232817" src="https://github.com/user-attachments/assets/816ad112-e3f5-438d-a213-58aedbabdf44" />
+Authentication flow · DOM manipulation · LocalStorage · UI/UX best practices
