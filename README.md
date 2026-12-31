@@ -16,7 +16,8 @@ Built as part of the **OutriX Web Development Internship**.
 - ✅ Form validation with clear error messages
 - 👁️ Show / hide password
 - 💾 LocalStorage-based authentication (simulated)
-- 🚪 Redirect to a dashboard after login
+- 🔐 Password saved as a salted hash (PBKDF2), never as plain text
+- 🚪 Dashboard with logout after login
 - 📱 Responsive UI
 
 ## Run
@@ -28,13 +29,17 @@ cd login-registration-system
 
 Open `index.html` in your browser.
 
+> This is a practice project. Everything runs in the browser, so anyone using it can change the saved data. A real login needs a server.
+
 ## Structure
 
 ```
 login-registration-system/
 ├── index.html
 ├── style.css
-└── script.js
+├── script.js
+└── pages/
+    └── dashboard.html
 ```
 
 ## What I learned
